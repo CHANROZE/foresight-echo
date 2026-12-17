@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-canvas font-body text-ink antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-line bg-white shadow-card;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-5 py-3 font-heading text-sm font-bold text-white transition hover:bg-primary-hover focus:outline-none focus:ring-4 focus:ring-primary/20 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-line bg-white px-5 py-3 font-heading text-sm font-bold text-ink transition hover:border-primary hover:bg-surface hover:text-primary focus:outline-none focus:ring-4 focus:ring-primary/15;
+  }
+
+  .btn-danger {
+    @apply inline-flex w-full items-center justify-center gap-2 rounded-xl bg-danger px-5 py-3 font-heading text-sm font-bold text-white transition hover:brightness-110 focus:outline-none focus:ring-4 focus:ring-danger/25;
+  }
+
+  .field-label {
+    @apply mb-2 block font-heading text-sm font-bold text-ink;
+  }
+
+  .field-input {
+    @apply w-full rounded-xl border border-line bg-white px-4 py-3 text-sm text-ink placeholder:text-ink-soft/60 transition focus:border-primary focus:outline-none focus:ring-4 focus:ring-primary/10;
+  }
+
+  .eyebrow {
+    @apply font-heading text-xs font-extrabold uppercase tracking-[0.18em] text-primary;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1.5 rounded-full px-3 py-1 font-heading text-xs font-bold;
+  }
+
+  .badge-success {
+    @apply badge bg-success-surface text-success-text;
+  }
+
+  .badge-accent {
+    @apply badge bg-accent-surface text-accent-text;
+  }
+
+  .badge-neutral {
+    @apply badge bg-surface text-ink-soft;
+  }
+
+  .section-title {
+    @apply font-heading text-xl font-extrabold text-ink md:text-2xl;
+  }
+}
